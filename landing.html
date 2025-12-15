@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>현대적인 랜딩 페이지</title>
+    <link rel="stylesheet" href="./landing.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="32" rx="8" fill="url(#gradient)"/>
+                        <path d="M16 8L24 16L16 24L8 16L16 8Z" fill="white"/>
+                        <defs>
+                            <linearGradient id="gradient" x1="0" y1="0" x2="32" y2="32">
+                                <stop offset="0%" stop-color="#667eea"/>
+                                <stop offset="100%" stop-color="#764ba2"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span>YourBrand</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#features">기능</a>
+                    <a href="#pricing">가격</a>
+                    <a href="#testimonials">후기</a>
+                    <a href="#contact">연락하기</a>
+                </div>
+                <button class="btn-primary">시작하기</button>
+                <button class="mobile-menu-btn" aria-label="메뉴">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="badge">🚀 새로운 기능 출시</div>
+                    <h1 class="hero-title">
+                        당신의 비즈니스를<br>
+                        <span class="gradient-text">혁신하세요</span>
+                    </h1>
+                    <p class="hero-description">
+                        최신 기술과 직관적인 디자인으로 비즈니스를 성장시키는 완벽한 솔루션입니다.
+                        지금 바로 시작하고 놀라운 변화를 경험하세요.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary btn-large">무료로 시작하기</button>
+                        <button class="btn-secondary btn-large">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M10 0C4.5 0 0 4.5 0 10s4.5 10 10 10 10-4.5 10-10S15.5 0 10 0zm3.5 10.8l-5 3c-.3.2-.7 0-.7-.3V6.5c0-.3.4-.5.7-.3l5 3c.3.2.3.6 0 .8z"/>
+                            </svg>
+                            데모 보기
+                        </button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">50K+</div>
+                            <div class="stat-label">활성 사용자</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">4.9/5</div>
+                            <div class="stat-label">평균 평점</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">99.9%</div>
+                            <div class="stat-label">가동 시간</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="floating-card card-1">
+                        <div class="card-icon">📊</div>
+                        <div class="card-text">
+                            <div class="card-title">실시간 분석</div>
+                            <div class="card-desc">데이터 추적</div>
+                        </div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="card-icon">🔒</div>
+                        <div class="card-text">
+                            <div class="card-title">보안 강화</div>
+                            <div class="card-desc">256-bit 암호화</div>
+                        </div>
+                    </div>
+                    <div class="floating-card card-3">
+                        <div class="card-icon">⚡</div>
+                        <div class="card-text">
+                            <div class="card-title">빠른 성능</div>
+                            <div class="card-desc">0.5초 로딩</div>
+                        </div>
+                    </div>
+                    <div class="hero-backdrop"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">기능</div>
+                <h2 class="section-title">강력한 기능들</h2>
+                <p class="section-description">
+                    비즈니스 성장에 필요한 모든 것을 제공합니다
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">초고속 성능</h3>
+                    <p class="feature-description">
+                        최적화된 인프라로 빠른 로딩 속도와 원활한 사용자 경험을 제공합니다.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M9 11l3 3 5-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">쉬운 사용성</h3>
+                    <p class="feature-description">
+                        직관적인 인터페이스로 누구나 쉽게 시작할 수 있습니다.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s-8-4.5-8-11V5l8-3 8 3v6c0 6.5-8 11-8 11z"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">강력한 보안</h3>
+                    <p class="feature-description">
+                        엔터프라이즈급 보안으로 데이터를 안전하게 보호합니다.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 16v-4M12 8h.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">24/7 지원</h3>
+                    <p class="feature-description">
+                        언제든지 문의하세요. 전문가 팀이 즉시 도와드립니다.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">확장 가능</h3>
+                    <p class="feature-description">
+                        비즈니스 성장에 맞춰 유연하게 확장할 수 있습니다.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">실시간 분석</h3>
+                    <p class="feature-description">
+                        강력한 대시보드로 비즈니스 지표를 실시간으로 확인하세요.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">가격</div>
+                <h2 class="section-title">합리적인 가격</h2>
+                <p class="section-description">
+                    비즈니스 규모에 맞는 플랜을 선택하세요
+                </p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">스타터</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">₩9,900</span>
+                            <span class="price-period">/월</span>
+                        </div>
+                        <p class="pricing-description">개인과 소규모 팀에 적합</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 기본 기능</li>
+                        <li>✓ 사용자 5명</li>
+                        <li>✓ 10GB 저장공간</li>
+                        <li>✓ 이메일 지원</li>
+                        <li class="disabled">✗ 고급 분석</li>
+                        <li class="disabled">✗ 우선 지원</li>
+                    </ul>
+                    <button class="btn-secondary btn-full">시작하기</button>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">인기</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">프로</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">₩29,900</span>
+                            <span class="price-period">/월</span>
+                        </div>
+                        <p class="pricing-description">성장하는 비즈니스에 최적</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 모든 기본 기능</li>
+                        <li>✓ 무제한 사용자</li>
+                        <li>✓ 100GB 저장공간</li>
+                        <li>✓ 우선 이메일 지원</li>
+                        <li>✓ 고급 분석</li>
+                        <li>✓ API 접근</li>
+                    </ul>
+                    <button class="btn-primary btn-full">시작하기</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">엔터프라이즈</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">맞춤형</span>
+                        </div>
+                        <p class="pricing-description">대규모 조직을 위한</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 모든 프로 기능</li>
+                        <li>✓ 무제한 사용자</li>
+                        <li>✓ 무제한 저장공간</li>
+                        <li>✓ 24/7 전화 지원</li>
+                        <li>✓ 맞춤 통합</li>
+                        <li>✓ 전담 매니저</li>
+                    </ul>
+                    <button class="btn-secondary btn-full">문의하기</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">고객 후기</div>
+                <h2 class="section-title">고객들의 이야기</h2>
+                <p class="section-description">
+                    실제 사용자들의 생생한 경험담을 들어보세요
+                </p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "이 솔루션을 도입한 후 생산성이 3배 향상되었습니다. 정말 놀라운 결과입니다!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">김</div>
+                        <div class="author-info">
+                            <div class="author-name">김민수</div>
+                            <div class="author-role">CEO, 스타트업A</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "직관적인 인터페이스 덕분에 팀원들이 빠르게 적응했고, 업무 효율이 크게 개선되었습니다."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">이</div>
+                        <div class="author-info">
+                            <div class="author-name">이지은</div>
+                            <div class="author-role">프로덕트 매니저, 테크컴</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "고객 지원팀의 빠른 대응과 전문성에 매우 만족합니다. 최고의 선택이었습니다."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">박</div>
+                        <div class="author-info">
+                            <div class="author-name">박준영</div>
+                            <div class="author-role">개발팀장, 디지털솔루션</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">지금 바로 시작하세요</h2>
+                <p class="cta-description">
+                    14일 무료 체험, 신용카드 필요 없음
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn-primary btn-large">무료로 시작하기</button>
+                    <button class="btn-secondary-white btn-large">영업팀과 상담하기</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="32" height="32" rx="8" fill="url(#gradient2)"/>
+                            <path d="M16 8L24 16L16 24L8 16L16 8Z" fill="white"/>
+                            <defs>
+                                <linearGradient id="gradient2" x1="0" y1="0" x2="32" y2="32">
+                                    <stop offset="0%" stop-color="#667eea"/>
+                                    <stop offset="100%" stop-color="#764ba2"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span>YourBrand</span>
+                    </div>
+                    <p class="footer-description">
+                        비즈니스 성장을 위한<br>완벽한 솔루션
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">제품</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">기능</a></li>
+                        <li><a href="#">가격</a></li>
+                        <li><a href="#">보안</a></li>
+                        <li><a href="#">로드맵</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">회사</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">소개</a></li>
+                        <li><a href="#">블로그</a></li>
+                        <li><a href="#">채용</a></li>
+                        <li><a href="#">연락처</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">리소스</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">문서</a></li>
+                        <li><a href="#">API</a></li>
+                        <li><a href="#">가이드</a></li>
+                        <li><a href="#">지원센터</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">법률</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">개인정보처리방침</a></li>
+                        <li><a href="#">이용약관</a></li>
+                        <li><a href="#">쿠키 정책</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 YourBrand. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./landing.js"></script>
+</body>
+</html>
